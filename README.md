@@ -6,13 +6,13 @@
 
 หน้านี้มีไว้สำหรับดาวน์โหลดตัวติดตั้งเท่านั้น
 
-## ดาวน์โหลดรุ่นล่าสุด (1.4.1)
+## ดาวน์โหลดรุ่นล่าสุด (1.4.2)
 
 | ระบบ | ไฟล์ |
 |---|---|
-| Windows 64-bit | [AetherBox-1.4.1-win-x64-setup.exe](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.1/AetherBox-1.4.1-win-x64-setup.exe) |
-| Mac ชิป Apple Silicon (M1 ขึ้นไป) | [AetherBox-1.4.1-mac-arm64.dmg](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.1/AetherBox-1.4.1-mac-arm64.dmg) |
-| Mac ชิป Intel | [AetherBox-1.4.1-mac-x64.dmg](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.1/AetherBox-1.4.1-mac-x64.dmg) |
+| Windows 64-bit | [AetherBox-1.4.2-win-x64-setup.exe](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.2/AetherBox-1.4.2-win-x64-setup.exe) |
+| Mac ชิป Apple Silicon (M1 ขึ้นไป) | [AetherBox-1.4.2-mac-arm64.dmg](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.2/AetherBox-1.4.2-mac-arm64.dmg) |
+| Mac ชิป Intel | [AetherBox-1.4.2-mac-x64.dmg](https://github.com/kwme/aetherbox-releases/releases/download/v1.4.2/AetherBox-1.4.2-mac-x64.dmg) |
 
 รุ่นก่อนหน้าและรายการที่เปลี่ยนของแต่ละรุ่นอยู่ที่หน้า [Releases](https://github.com/kwme/aetherbox-releases/releases)
 
